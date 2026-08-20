@@ -1,0 +1,36 @@
+<svg width="1200" height="420" viewBox="0 0 1200 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="420" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#08111F"/>
+    <stop offset="0.55" stop-color="#0D1B2A"/>
+    <stop offset="1" stop-color="#102A43"/>
+  </linearGradient>
+  <linearGradient id="accent" x1="180" y1="60" x2="1040" y2="360" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#38BDF8"/>
+    <stop offset="1" stop-color="#6366F1"/>
+  </linearGradient>
+  <filter id="blur"><feGaussianBlur stdDeviation="45"/></filter>
+</defs>
+<rect width="1200" height="420" rx="28" fill="url(#bg)"/>
+<circle cx="1020" cy="50" r="150" fill="#38BDF8" opacity="0.12" filter="url(#blur)"/>
+<circle cx="180" cy="390" r="150" fill="#6366F1" opacity="0.12" filter="url(#blur)"/>
+<path d="M0 330C190 275 315 365 500 315C690 264 790 190 1200 260" stroke="#38BDF8" stroke-opacity="0.12" stroke-width="2"/>
+<rect x="58" y="54" width="1084" height="312" rx="22" fill="#0B1625" fill-opacity="0.78" stroke="#FFFFFF" stroke-opacity="0.08"/>
+<rect x="88" y="84" width="76" height="8" rx="4" fill="url(#accent)"/>
+<text x="88" y="154" fill="#E8F1FA" font-family="Inter,Arial,sans-serif" font-size="48" font-weight="700">Aniket Sharma</text>
+<text x="90" y="191" fill="#9FB3C8" font-family="Inter,Arial,sans-serif" font-size="20">Full-Stack Developer · Java · React · Spring Boot · DSA</text>
+<rect x="88" y="226" width="188" height="48" rx="14" fill="#10263A" stroke="#38BDF8" stroke-opacity="0.25"/>
+<text x="112" y="256" fill="#D8F3FF" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="600">⌂ HomeSync mindset</text>
+<rect x="290" y="226" width="172" height="48" rx="14" fill="#10263A" stroke="#FFFFFF" stroke-opacity="0.08"/>
+<text x="314" y="256" fill="#D6E2EE" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="600">⚡ Build · Ship · Learn</text>
+<rect x="476" y="226" width="160" height="48" rx="14" fill="#10263A" stroke="#FFFFFF" stroke-opacity="0.08"/>
+<text x="500" y="256" fill="#D6E2EE" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="600">⌘ Clean systems</text>
+<rect x="760" y="95" width="324" height="232" rx="20" fill="#0F2032" stroke="#FFFFFF" stroke-opacity="0.08"/>
+<text x="790" y="132" fill="#8FA9BF" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="600">CURRENT FOCUS</text>
+<text x="790" y="170" fill="#F1F7FC" font-family="Inter,Arial,sans-serif" font-size="24" font-weight="700">Real-world products</text>
+<text x="790" y="198" fill="#9FB3C8" font-family="Inter,Arial,sans-serif" font-size="14">Matching · Chat · APIs · IoT</text>
+<rect x="790" y="224" width="264" height="1" fill="#FFFFFF" fill-opacity="0.08"/>
+<circle cx="801" cy="255" r="6" fill="#38BDF8"/><text x="820" y="260" fill="#C9D7E5" font-family="Inter,Arial,sans-serif" font-size="14">HomeSync</text>
+<circle cx="801" cy="283" r="6" fill="#818CF8"/><text x="820" y="288" fill="#C9D7E5" font-family="Inter,Arial,sans-serif" font-size="14">Dear You</text>
+<circle cx="801" cy="311" r="6" fill="#22C55E"/><text x="820" y="316" fill="#C9D7E5" font-family="Inter,Arial,sans-serif" font-size="14">Hostel Energy Saver</text>
+</svg>
